@@ -86,7 +86,7 @@ pub const SEG_END: u8 = 0x80;
 /// is a 16-bit big-endian field counting only the bytes after the header, so
 /// a body can be at most `u16::MAX` (65535) bytes. Anything larger cannot be
 /// framed in a single segment and — for an ODS — must be split into several
-/// fragments sharing one `object_id` (see [`encode_ods_fragments`]).
+/// fragments sharing one `object_id` (see `encode_ods_fragments`).
 pub const MAX_SEGMENT_BODY: usize = u16::MAX as usize;
 
 /// Upper bound on a single graphics-plane / object dimension, used to reject
