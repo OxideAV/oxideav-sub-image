@@ -14,9 +14,9 @@ keywords = ["multimedia", "subtitle", "image", "dvdsub", "pgs"]
 categories = ["multimedia", "parser-implementations"]
 
 [dependencies]
-oxideav-core = "0.1"
+oxideav-core = "0.3"
 [dev-dependencies]
-oxideav-core = "0.1"
+oxideav-core = "0.3"
 # Round 403 (depth-mode benchmarks): Criterion drives the `rle` harness so
 # future optimisation rounds can A/B-test tweaks to the bitmap-subtitle
 # run-length hot loops (PGS `encode_rle` / `decode_rle` and the DVB
